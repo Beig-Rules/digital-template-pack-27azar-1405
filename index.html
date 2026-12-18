@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>پک قالب آماده | فروش محصول دیجیتال فارسی</title>
+  <meta name="description" content="مجموعه قالب‌های آماده پورتفولیو، لندینگ و رزومه فارسی RTL.">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#F4F4F2;--surface:#FFFFFF;--text:#0A0A0A;--muted:#6B6B6B;--border:#E2E2E0;--accent:#0A0A0A}
+    [data-theme="dark"]{--bg:#0A0A0A;--surface:#111;--text:#F4F4F2;--muted:#AAA;--border:#222;--accent:#FFF}
+    *{box-sizing:border-box;margin:0;padding:0}body{font-family:'Vazirmatn',sans-serif;background:var(--bg);color:var(--text);line-height:1.75}
+    .container{max-width:1100px;margin:0 auto;padding:0 24px}
+    header{border-bottom:1px solid var(--border);padding:18px 0;position:sticky;top:0;background:var(--bg);z-index:10}
+    nav{display:flex;justify-content:space-between;align-items:center}.logo{font-weight:700}.theme-toggle{background:none;border:1px solid var(--border);padding:6px 14px;border-radius:4px;cursor:pointer;color:var(--text);font-family:inherit}
+    .hero{padding:110px 0;text-align:center}.hero h1{font-size:clamp(2.4rem,5vw,3.5rem);margin-bottom:16px}.hero p{color:var(--muted);max-width:680px;margin:0 auto 32px}
+    .btn{display:inline-block;background:var(--accent);color:var(--bg);padding:14px 28px;text-decoration:none;border-radius:4px;font-weight:500;margin:6px}
+    section{padding:80px 0;border-top:1px solid var(--border)}h2{text-align:center;margin-bottom:40px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}.card{background:var(--surface);border:1px solid var(--border);padding:28px;border-radius:6px}
+    footer{border-top:1px solid var(--border);padding:40px 0;text-align:center;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header><div class="container"><nav><div class="logo">پک قالب</div><button class="theme-toggle" onclick="toggleTheme()">تیره / روشن</button></nav></div></header>
+  <section class="hero"><div class="container"><h1>قالب‌های آماده<br>فارسی و RTL</h1><p>12 قالب پورتفولیو، لندینگ و رزومه برای طراحان و توسعه‌دهندگان. کاملاً پاسخگو و آماده استفاده.</p><a href="#buy" class="btn">خرید پک</a></div></section>
+  <section><div class="container"><h2>محتوای پک</h2><div class="grid"><div class="card"><h3>4 پورتفولیو</h3><p>برای طراح و توسعه.</p></div><div class="card"><h3>5 لندینگ</h3><p>SaaS و محصول دیجیتال.</p></div><div class="card"><h3>3 رزومه</h3><p>قابل ویرایش کامل.</p></div></div></div></section>
+  <section id="buy" style="text-align:center"><div class="container"><h2>همین الان بخرید</h2><p>پرداخت امن و دانلود فوری.</p><br><a href="#" class="btn">خرید با 249 هزار تومان</a></div></section>
+  <footer><div class="container">پک قالب فارسی © 1405</div></footer>
+  <script>function toggleTheme(){const h=document.documentElement;const c=h.getAttribute('data-theme')||'light';const n=c==='light'?'dark':'light';h.setAttribute('data-theme',n);localStorage.setItem('theme',n)}const s=localStorage.getItem('theme');if(s)document.documentElement.setAttribute('data-theme',s);</script>
+</body>
+</html>
